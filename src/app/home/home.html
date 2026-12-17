@@ -1,0 +1,16 @@
+<div style="max-width: 600px; padding: 24px; margin: auto">
+  <igx-data-chart width="100%" height="400px" chartTitle="Sample Data" [dataSource]="data()">
+    <igx-numeric-x-axis #xAxis name="xAxis" title="X" ></igx-numeric-x-axis>
+    <igx-numeric-y-axis #yAxis name="yAxis" title="Y" minimumValue="0" maximumValue="10000" [formatLabel]="formatLabel"></igx-numeric-y-axis>
+    <igx-scatter-line-series
+      name="series1"
+      markerType="Circle"
+      [dataSource]="data()"
+      [xAxis]="xAxis"
+      [yAxis]="yAxis"
+      xMemberPath="x"
+      yMemberPath="y"
+      [showDefaultTooltip]="false"
+    ></igx-scatter-line-series>
+  </igx-data-chart>
+</div>
